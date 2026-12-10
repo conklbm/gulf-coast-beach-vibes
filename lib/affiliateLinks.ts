@@ -141,6 +141,12 @@ const affiliateLinks: Record<string, string> = {
   // ── PDF Resources (hosted on themobilerundown.com) ───────────────────────
   'ebook-mardi-gras':                'https://www.themobilerundown.com/wp-content/uploads/2025/01/Experience-Mardi-Gras-Like-a-Local.pdf',
   'ebook-mardi-gras-schedule-2026':  'https://www.themobilerundown.com/wp-content/uploads/2026/02/2026-MARDI-GRAS-rundown-parade-schedule.pdf',
+
+  // ── Etsy Shop Links (for /links bio page) ────────────────────────────────
+  'etsy-tees':                       'https://www.etsy.com/shop/GulfCoastBeachVibes?section_id=59909347&utm_source=gcbv_links&utm_medium=social',  // ✓ tracked
+  'etsy-wall-art':                   'https://www.etsy.com/shop/GulfCoastBeachVibes?section_id=61025911&utm_source=gcbv_links&utm_medium=social',  // ✓ tracked
+  'etsy-dog-art':                    'https://www.etsy.com/shop/GulfCoastBeachVibes?search_query=dog&utm_source=gcbv_links&utm_medium=social',     // ✓ tracked
+  'etsy-shop':                       'https://www.etsy.com/shop/GulfCoastBeachVibes?utm_source=gcbv_links&utm_medium=social',                       // ✓ tracked
 }
 
 export default affiliateLinks
