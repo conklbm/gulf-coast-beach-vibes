@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { SOCIAL } from '@/lib/social'
-import { EtsyIcon, FacebookIcon, PinterestIcon } from '@/components/SocialIcons'
+import { EtsyIcon, FacebookIcon, InstagramIcon, PinterestIcon } from '@/components/SocialIcons'
 
 const footerLinks = {
   Explore: [
@@ -21,6 +21,7 @@ const footerLinks = {
     { href: SOCIAL.etsy,      label: 'Shop on Etsy', external: true },
     { href: SOCIAL.facebook,  label: 'Facebook Page', external: true },
     { href: SOCIAL.pinterest, label: 'Pinterest', external: true },
+    { href: SOCIAL.instagram, label: 'Instagram', external: true },
     { href: '/newsletter', label: 'Get the Insider Tips' },
     { href: '/about', label: 'About' },
     { href: '/contact', label: 'Contact' },
@@ -79,6 +80,16 @@ export default function Footer() {
               >
                 <PinterestIcon />
                 Pinterest
+              </a>
+              <a
+                href={SOCIAL.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10
+                           hover:bg-white/20 text-sm font-medium transition-colors"
+              >
+                <InstagramIcon />
+                Instagram
               </a>
               <a
                 href={SOCIAL.etsy}
