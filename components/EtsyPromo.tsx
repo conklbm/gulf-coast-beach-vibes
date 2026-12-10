@@ -1,5 +1,5 @@
 import { SOCIAL } from '@/lib/social'
-import { EtsyIcon, FacebookIcon, PinterestIcon } from '@/components/SocialIcons'
+import { EtsyIcon, FacebookIcon, InstagramIcon, PinterestIcon } from '@/components/SocialIcons'
 
 interface EtsyPromoProps {
   /** Optional post-specific lead-in, e.g. "Planning a fall beach trip?" */
@@ -65,6 +65,14 @@ export default function EtsyPromo({ lead }: EtsyPromoProps) {
               className="inline-flex items-center gap-1.5 font-medium text-ocean hover:underline"
             >
               <PinterestIcon className="w-4 h-4" /> Pinterest
+            </a>
+            <a
+              href={SOCIAL.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 font-medium text-ocean hover:underline"
+            >
+              <InstagramIcon className="w-4 h-4" /> Instagram
             </a>
           </p>
         </div>

@@ -1,5 +1,5 @@
 import { SOCIAL } from '@/lib/social'
-import { EtsyIcon, FacebookIcon, PinterestIcon } from '@/components/SocialIcons'
+import { EtsyIcon, FacebookIcon, InstagramIcon, PinterestIcon } from '@/components/SocialIcons'
 
 /** Homepage band promoting the new GCBV Etsy shop + social follows. */
 export default function EtsyShopSection() {
@@ -60,6 +60,15 @@ export default function EtsyShopSection() {
                   className="w-9 h-9 inline-flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
                 >
                   <PinterestIcon />
+                </a>
+                <a
+                  href={SOCIAL.instagram}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Gulf Coast Beach Vibes on Instagram"
+                  className="w-9 h-9 inline-flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+                >
+                  <InstagramIcon />
                 </a>
               </div>
             </div>

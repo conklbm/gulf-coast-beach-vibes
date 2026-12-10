@@ -6,7 +6,8 @@
 export const SOCIAL = {
   facebook:  'https://www.facebook.com/gulfcoastbeachvibes',
   pinterest: 'https://www.pinterest.com/gulfcoastbeachvibes/',
+  instagram: 'https://www.instagram.com/gulfcoastbeachvibes',
   etsy:      'https://www.etsy.com/shop/GulfCoastBeachVibes',
 } as const
 
-export const SAME_AS: string[] = [SOCIAL.facebook, SOCIAL.pinterest, SOCIAL.etsy]
+export const SAME_AS: string[] = [SOCIAL.facebook, SOCIAL.pinterest, SOCIAL.instagram, SOCIAL.etsy]
