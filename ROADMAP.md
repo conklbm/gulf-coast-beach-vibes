@@ -36,6 +36,7 @@ Ranked, 3 to 5 items. **Proposed by Sage, not approved.** Only Brooks moves item
 
 ## In progress
 - [Feature] Blog cover tool + `ogImage` on new posts. Sage. [PR #6](https://github.com/conklbm/gulf-coast-beach-vibes/pull/6) (`feat/blog-cover-tool`), opened 2026-11-10, waiting on Brooks
+- [Feature] Links-in-bio page (`/links`): Etsy shop buttons, travel guides, newsletter, socials, optional featured item; clicks tracked via `/go/links-*`. [PR #18](https://github.com/conklbm/gulf-coast-beach-vibes/pull/18) (`feat/links-page`), opened 2026-12-10, waiting on Brooks + Tish
 - [Tech] ROADMAP.md + CONTENT.md + KEYWORDS.md pilot (this PR). Sage. Opened 2026-11-10, waiting on Brooks
 
 ## Done
