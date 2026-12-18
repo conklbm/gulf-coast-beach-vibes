@@ -316,6 +316,17 @@ export const posts: Post[] = [
     readTime: '10 min read',
   },
   {
+    slug: 'seaside-florida-guide',
+    title: "Seaside, Florida Guide: Parking, Things to Do & WaterColor",
+    excerpt:
+      "Seaside, Florida on 30A: where it is, how managed parking and the free shuttle work, what to do in half a day or a full day, and Seaside vs WaterColor.",
+    category: 'Destination Guides',
+    heroImage: '/images/seaside-florida.jpg',
+    ogImage: '/images/covers/seaside-florida-guide.png',
+    publishedAt: '2026-12-18',
+    readTime: '6 min read',
+  },
+  {
     slug: 'gulf-coast-road-trip-itinerary',
     title: 'The Ultimate Gulf Coast Road Trip: Dauphin Island to Panama City Beach',
     excerpt:
@@ -746,6 +757,17 @@ export const posts: Post[] = [
     readTime: '8 min read',
   },
   {
+    slug: 'gulf-coast-in-january',
+    title: "Gulf Coast in January 2027: Weather, Snowbirds & Is It Worth It?",
+    excerpt:
+      "Is Destin in January worth it? NOAA weather and water temps, snowbird season, the Polar Bear Dip and Mardi Gras kickoffs, plus an honest verdict for 2027.",
+    category: 'Travel Tips',
+    heroImage: '/images/gulf-coast-in-december.webp',
+    ogImage: '/images/covers/gulf-coast-in-january.png',
+    publishedAt: '2026-12-18',
+    readTime: '7 min read',
+  },
+  {
     slug: 'gulf-coast-from-houston',
     title: 'Gulf Coast Beach from Houston: Everything You Need to Know',
     excerpt:
@@ -1016,6 +1038,17 @@ export const posts: Post[] = [
     readTime: '10 min read',
   },
   {
+    slug: 'owa-foley-guide',
+    title: "OWA Parks & Resort in Foley, AL: What to Know Before You Go",
+    excerpt:
+      "Planning OWA in Foley from Gulf Shores or Orange Beach? What's at Tropic Falls and Downtown OWA, how to get there, and why it's a good rainy-day plan.",
+    category: 'Family Travel',
+    heroImage: '/images/local/owa-parks-resort-foley-sign.webp',
+    ogImage: '/images/covers/owa-foley-guide.png',
+    publishedAt: '2026-12-18',
+    readTime: '6 min read',
+  },
+  {
     slug: 'henderson-beach-state-park-guide',
     title: 'Henderson Beach State Park: Complete Destin Visitor Guide',
     excerpt:
@@ -1065,6 +1098,17 @@ export const posts: Post[] = [
     heroImage: '/images/best-gulf-coast-state-parks.webp',
     publishedAt: '2026-09-11',
     readTime: '8 min read',
+  },
+  {
+    slug: 'gulf-state-park-pier-guide',
+    title: "Gulf State Park Pier Guide: Fishing, Sightseeing, Fees & Hours",
+    excerpt:
+      "Gulf State Park Pier in Gulf Shores is open 24 hours. Here are the parking, fishing and sightseeing fees, staffed hours, fish species and license rules.",
+    category: 'Destination Guides',
+    heroImage: '/images/local/gulf-state-park-boardwalk-sunset.webp',
+    ogImage: '/images/covers/gulf-state-park-pier-guide.png',
+    publishedAt: '2026-12-18',
+    readTime: '6 min read',
   },
   {
     slug: 'gulf-state-park-campground-guide',
@@ -1178,6 +1222,17 @@ export const posts: Post[] = [
     readTime: '7 min read',
   },
   {
+    slug: 'johnson-beach-perdido-key-guide',
+    title: "Johnson Beach on Perdido Key: Fees, Hours & Visitor Guide",
+    excerpt:
+      "Perdido Key's Johnson Beach: the $25 entrance fee, card-only payment, seasonal hours, parking at the turnaround, dog and camping rules, and directions.",
+    category: 'Destination Guides',
+    heroImage: '/images/local/perdido-pass-gulf-view.webp',
+    ogImage: '/images/covers/johnson-beach-perdido-key-guide.png',
+    publishedAt: '2026-12-18',
+    readTime: '6 min read',
+  },
+  {
     slug: 'best-restaurants-perdido-key',
     title: "Perdido Key Restaurants: Where to Eat on the Key",
     excerpt:
@@ -1266,6 +1321,28 @@ export const posts: Post[] = [
     category: 'Travel Tips',
     heroImage: '/images/local/ob-fall-sunset-beach-2.webp',
     publishedAt: '2026-10-14',
+    readTime: '7 min read',
+  },
+  {
+    slug: 'mobile-mardi-gras-guide',
+    title: "Mobile Mardi Gras 2027: A Day-Trip Guide for Beach Visitors",
+    excerpt:
+      "Mobile Mardi Gras 2027 as a day trip from the beach: key parade dates, Fat Tuesday Feb. 9, parking rules, MoonPies and beach-side parades nearby.",
+    category: 'Travel Tips',
+    heroImage: '/images/gulf-coast-in-december.webp',
+    ogImage: '/images/covers/mobile-mardi-gras-guide.png',
+    publishedAt: '2026-12-18',
+    readTime: '6 min read',
+  },
+  {
+    slug: 'gulf-coast-in-february',
+    title: "Gulf Coast in February 2027: Weather, Mardi Gras & Snowbirds",
+    excerpt:
+      "Destin in February brings mild days, a cold Gulf and Mardi Gras parades from Mobile to Orange Beach. 2027 parade dates, NOAA temps and what to pack.",
+    category: 'Travel Tips',
+    heroImage: '/images/local/ob-fall-sunset-beach-1.webp',
+    ogImage: '/images/covers/gulf-coast-in-february.png',
+    publishedAt: '2026-12-18',
     readTime: '7 min read',
   },
   {

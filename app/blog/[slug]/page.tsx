@@ -36,6 +36,7 @@ import FortWaltonBeachGuideContent from './content/fort-walton-beach-guide'
 import FortWaltonBeachVsDestinContent from './content/fort-walton-beach-vs-destin'
 import DauphinIslandGuideContent from './content/dauphin-island-guide'
 import ThirtyAFloridaGuideContent from './content/30a-florida-guide'
+import SeasideFloridaGuideContent from './content/seaside-florida-guide'
 import GulfCoastRoadTripItineraryContent from './content/gulf-coast-road-trip-itinerary'
 import ThreeDaysInPensacolaBeachContent from './content/3-days-in-pensacola-beach'
 import OrangeBeachVsPensacolaBeachContent from './content/orange-beach-vs-pensacola-beach'
@@ -79,6 +80,7 @@ import GulfCoastInMarchContent from './content/gulf-coast-in-march'
 import GulfCoastInMayContent from './content/gulf-coast-in-may'
 import GulfCoastInSeptemberContent from './content/gulf-coast-in-september'
 import GulfCoastInDecemberContent from './content/gulf-coast-in-december'
+import GulfCoastJanuaryContent from './content/gulf-coast-in-january'
 import GulfCoastFromHoustonContent from './content/gulf-coast-from-houston'
 import GulfCoastFromDallasContent from './content/gulf-coast-from-dallas'
 import GulfCoastFromKnoxvilleContent from './content/gulf-coast-from-knoxville'
@@ -106,6 +108,7 @@ import GulfCoastFishingGuideContent from './content/gulf-coast-fishing-guide'
 import BestGulfCoastStateParksContent from './content/best-gulf-coast-state-parks'
 import GulfCoastHoneymoonContent from './content/gulf-coast-honeymoon'
 import GulfCoastWithKidsContent from './content/gulf-coast-with-kids'
+import OwaFoleyGuideContent from './content/owa-foley-guide'
 
 interface Props {
   params: { slug: string }
@@ -118,6 +121,7 @@ import BestRestaurantsDestinContent from './content/best-restaurants-destin'
 import BestRestaurantsMiramarBeachContent from './content/best-restaurants-miramar-beach'
 
 import GulfStateParkGuideContent from './content/gulf-state-park-guide'
+import GulfStateParkPierGuideContent from './content/gulf-state-park-pier-guide'
 import GulfStateParkCampgroundGuideContent from './content/gulf-state-park-campground-guide'
 import DestinHarborWalkGuideContent from './content/destin-harborwalk-guide'
 import BestSeafoodGulfShoresContent from './content/best-seafood-gulf-shores'
@@ -128,12 +132,15 @@ import MobileBayFerryGuideContent from './content/mobile-bay-ferry-guide'
 import TheWharfOrangeBeachGuideContent from './content/the-wharf-orange-beach-guide'
 import BestRestaurantsOrangeBeachContent from './content/best-restaurants-orange-beach'
 import GulfCoastNovemberContent from './content/gulf-coast-in-november'
+import MobileMardiGrasGuideContent from './content/mobile-mardi-gras-guide'
+import GulfCoastFebruaryContent from './content/gulf-coast-in-february'
 import FortPickensDayGuideContent from './content/fort-pickens-day-guide'
 import GraytonBeachStateParkGuideContent from './content/grayton-beach-state-park-guide'
 import ShellIslandPanamaCityBeachGuideContent from './content/shell-island-panama-city-beach-guide'
 
 import FortMorganAlabamaGuideContent from './content/fort-morgan-alabama-guide'
 import PerdidoKeyGuideContent from './content/perdido-key-guide'
+import JohnsonBeachPerdidoKeyGuideContent from './content/johnson-beach-perdido-key-guide'
 import BestRestaurantsPerdidoKeyContent from './content/best-restaurants-perdido-key'
 import OkaloosaIslandGuideContent from './content/okaloosa-island-guide'
 
@@ -155,6 +162,8 @@ const CONTENT_MAP: Record<string, React.ComponentType> = {
   'closest-airports-gulf-coast-beaches': ClosestAirportsGulfCoastBeachesContent,
   'best-restaurants-orange-beach': BestRestaurantsOrangeBeachContent,
   'gulf-coast-in-november': GulfCoastNovemberContent,
+  'mobile-mardi-gras-guide': MobileMardiGrasGuideContent,
+  'gulf-coast-in-february': GulfCoastFebruaryContent,
   'watching-starship-launch-south-padre-island': WatchingStarshipLaunchSouthPadreIslandContent,
   'best-breakfast-gulf-coast': BestBreakfastGulfCoastContent,
   'quietest-gulf-coast-beaches': QuietestGulfCoastBeachesContent,
@@ -163,6 +172,7 @@ const CONTENT_MAP: Record<string, React.ComponentType> = {
   'best-waterfront-restaurants-fort-walton-beach': BestWaterfrontRestaurantsFortWaltonBeachContent,
   'fort-morgan-alabama-guide': FortMorganAlabamaGuideContent,
   'perdido-key-guide': PerdidoKeyGuideContent,
+  'johnson-beach-perdido-key-guide': JohnsonBeachPerdidoKeyGuideContent,
   'best-restaurants-perdido-key': BestRestaurantsPerdidoKeyContent,
   'okaloosa-island-guide': OkaloosaIslandGuideContent,
   'the-wharf-orange-beach-guide': TheWharfOrangeBeachGuideContent,
@@ -171,6 +181,7 @@ const CONTENT_MAP: Record<string, React.ComponentType> = {
   'shell-island-panama-city-beach-guide': ShellIslandPanamaCityBeachGuideContent,
   'mobile-bay-ferry-guide': MobileBayFerryGuideContent,
   'gulf-state-park-guide': GulfStateParkGuideContent,
+  'gulf-state-park-pier-guide': GulfStateParkPierGuideContent,
   'gulf-state-park-campground-guide': GulfStateParkCampgroundGuideContent,
   'destin-harborwalk-guide': DestinHarborWalkGuideContent,
   'best-seafood-gulf-shores': BestSeafoodGulfShoresContent,
@@ -199,6 +210,7 @@ const CONTENT_MAP: Record<string, React.ComponentType> = {
   'best-gulf-coast-state-parks': BestGulfCoastStateParksContent,
   'gulf-coast-honeymoon': GulfCoastHoneymoonContent,
   'gulf-coast-with-kids': GulfCoastWithKidsContent,
+  'owa-foley-guide': OwaFoleyGuideContent,
   'gulf-coast-beach-packing-list': PackingListContent,
   'best-things-to-do-gulf-shores': BestThingsToDoGulfShoresContent,
   'best-gulf-coast-beaches-for-families': BestGulfCoastBeachesFamiliesContent,
@@ -227,6 +239,7 @@ const CONTENT_MAP: Record<string, React.ComponentType> = {
   'fort-walton-beach-vs-destin': FortWaltonBeachVsDestinContent,
   'dauphin-island-guide': DauphinIslandGuideContent,
   '30a-florida-guide': ThirtyAFloridaGuideContent,
+  'seaside-florida-guide': SeasideFloridaGuideContent,
   'gulf-coast-road-trip-itinerary': GulfCoastRoadTripItineraryContent,
   '3-days-in-pensacola-beach': ThreeDaysInPensacolaBeachContent,
   'orange-beach-vs-pensacola-beach': OrangeBeachVsPensacolaBeachContent,
@@ -270,6 +283,7 @@ const CONTENT_MAP: Record<string, React.ComponentType> = {
   'gulf-coast-in-may': GulfCoastInMayContent,
   'gulf-coast-in-september': GulfCoastInSeptemberContent,
   'gulf-coast-in-december': GulfCoastInDecemberContent,
+  'gulf-coast-in-january': GulfCoastJanuaryContent,
   'gulf-coast-from-houston': GulfCoastFromHoustonContent,
   'gulf-coast-from-dallas': GulfCoastFromDallasContent,
   'gulf-coast-from-knoxville': GulfCoastFromKnoxvilleContent,
