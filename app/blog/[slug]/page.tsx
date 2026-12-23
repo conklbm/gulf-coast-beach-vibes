@@ -151,11 +151,13 @@ import DestinFromJacksonvilleContent from './content/destin-from-jacksonville'
 import BestWaterfrontRestaurantsFortWaltonBeachContent from './content/best-waterfront-restaurants-fort-walton-beach'
 
 import WatchingStarshipLaunchSouthPadreIslandContent from './content/watching-starship-launch-south-padre-island'
+import StarlinkMiniGulfCoastContent from './content/starlink-mini-gulf-coast'
 import BestRestaurants30AContent from './content/best-restaurants-30a'
 import BaytowneWharfGuideContent from './content/baytowne-wharf-guide'
 import RoyalRedShrimpGulfCoastContent from './content/royal-red-shrimp-gulf-coast'
 import ClosestAirportsGulfCoastBeachesContent from './content/closest-airports-gulf-coast-beaches'
 const CONTENT_MAP: Record<string, React.ComponentType> = {
+  'starlink-mini-gulf-coast': StarlinkMiniGulfCoastContent,
   'best-restaurants-30a': BestRestaurants30AContent,
   'baytowne-wharf-guide': BaytowneWharfGuideContent,
   'royal-red-shrimp-gulf-coast': RoyalRedShrimpGulfCoastContent,
