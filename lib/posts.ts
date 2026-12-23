@@ -1375,6 +1375,16 @@ export const posts: Post[] = [
     publishedAt: '2026-10-19',
     readTime: '8 min read',
   },
+  {
+    slug: 'starlink-mini-gulf-coast',
+    title: 'Starlink Mini on the Gulf Coast: Storm Backup, Boating, and Beach Trips (Plus the Holiday Deal)',
+    excerpt:
+      'How Gulf Coast locals use the Starlink Mini for storm and hurricane backup internet, boating, RV trips, and camping, plus the current holiday deal and how to get the $150 referral bonus.',
+    category: 'Travel Tips',
+    heroImage: '/images/gulf-coast-camping.webp',
+    publishedAt: '2026-12-23',
+    readTime: '6 min read',
+  },
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
