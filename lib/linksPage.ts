@@ -38,6 +38,15 @@ export interface LinksPageFeatured {
 }
 
 export const LINKS_PAGE_BUTTONS: LinksPageButton[] = [
+  // TEMPORARY holiday deal: runs through Dec 31, 2026. Remove this entry after that.
+  {
+    slug: 'links-starlink-mini-deal',
+    label: 'Starlink Mini Holiday Deal ($99 + $150 Bonus)',
+    url: '/blog/starlink-mini-gulf-coast',
+    description: 'Storm backup, boating & beach trips — Roam offer ends Dec 31',
+    icon: 'guide',
+    highlight: true,
+  },
   {
     slug: 'links-etsy-tees',
     label: 'Shop Beach Tees',
