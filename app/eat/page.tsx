@@ -68,7 +68,7 @@ const eatGuides = [
     title: "Navarre Beach Restaurants: Where to Eat in 2026",
     excerpt:
       "Navarre Beach restaurants open after Hurricane Isaias: island-side waterfront spots and casual Navarre Parkway picks.",
-    imageSrc: '/images/navarre-beach-florida.jpg',
+    imageSrc: '/images/navarre-beach-florida.webp',
     category: 'Navarre Beach',
     meta: 'Dining guide',
   },
@@ -86,7 +86,7 @@ const eatGuides = [
     title: 'Best Breakfast Spots on the Gulf Coast',
     excerpt:
       "The Gulf Coast does breakfast right — from old-school diners to biscuit joints to oceanview egg sandwiches. Here are the spots worth waking up early for.",
-    imageSrc: '/images/restaurants.jpg',
+    imageSrc: '/images/restaurants.webp',
     category: 'All Destinations',
     meta: 'Breakfast guide',
   },

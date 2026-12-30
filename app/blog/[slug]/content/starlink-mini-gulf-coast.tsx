@@ -69,8 +69,8 @@ export default function StarlinkMiniGulfCoastContent() {
         <Image
           src="/images/starlink-holiday-offer-50-percent-off-residential-ends-dec-26.webp"
           alt="Starlink homepage holiday offer showing 50% off Residential service in select areas, ending December 26, with At Home and On the Go ($99 Mini, typically $249) options"
-          width={1920}
-          height={945}
+          width={1440}
+          height={709}
           className="rounded-2xl w-full h-auto"
         />
         <figcaption className="text-sm text-navy/60 mt-2">
@@ -110,8 +110,8 @@ export default function StarlinkMiniGulfCoastContent() {
         <Image
           src="/images/starlink-roam-holiday-offer-one-time-payment-150-referral.webp"
           alt="Starlink Roam order page showing the Tesla Holiday offer through December 31, Starlink Mini for $99 (typically $249), the $150 referral bonus for each person, and One-Time Payment selected"
-          width={1920}
-          height={945}
+          width={1440}
+          height={709}
           className="rounded-2xl w-full h-auto"
         />
         <figcaption className="text-sm text-navy/60 mt-2">
@@ -164,8 +164,8 @@ export default function StarlinkMiniGulfCoastContent() {
         <Image
           src="/images/starlink-mini-checkout-roam-unlimited-free-car-adapter-119.webp"
           alt="Starlink checkout with Roam Unlimited selected, the Car Adapter checked and marked Free, Mini Kit $99, Standard Delivery $20, and $119 due today before tax"
-          width={1920}
-          height={945}
+          width={1440}
+          height={709}
           className="rounded-2xl w-full h-auto"
         />
         <figcaption className="text-sm text-navy/60 mt-2">
