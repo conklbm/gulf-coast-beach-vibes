@@ -132,7 +132,7 @@ export default function LinksPage() {
       {/* Beach hero */}
       <section className="relative h-56 sm:h-72 overflow-hidden" aria-label="Gulf Coast Beach Vibes">
         <Image
-          src="/images/gulf-shores-beach-alabama.jpg"
+          src="/images/gulf-shores-beach-alabama.webp"
           alt="Aerial view of white sand and emerald-green Gulf water along Gulf Shores, Alabama"
           fill
           priority

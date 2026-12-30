@@ -43,7 +43,7 @@ const categories = [
     href:        '/eat',
     label:       'Restaurants & Food',
     icon:        '🍽️',
-    imageSrc:    '/images/restaurants.jpg',
+    imageSrc:    '/images/restaurants.webp',
     imageAlt:    'Fresh Gulf seafood',
     description: 'Best eats on the coast',
   },
@@ -51,7 +51,7 @@ const categories = [
     href:        '/activities',
     label:       'Activities',
     icon:        '🏄',
-    imageSrc:    '/images/parasailing-beach-activities.jpg',
+    imageSrc:    '/images/parasailing-beach-activities.webp',
     imageAlt:    'Water sports on the Gulf Coast',
     description: 'Things to do & see',
   },
@@ -59,7 +59,7 @@ const categories = [
     href:        '/blog',
     label:       'Travel Tips',
     icon:        '📋',
-    imageSrc:    '/images/travel-tips-beach-luggage.jpg',
+    imageSrc:    '/images/travel-tips-beach-luggage.webp',
     imageAlt:    'Beach travel planning',
     description: 'Guides, packing lists & more',
   },
@@ -78,7 +78,7 @@ export default function HomePage() {
     <>
       {/* ── 1. HERO ─────────────────────────────────────────────── */}
       <HeroSection
-        imageSrc="/images/home-hero.jpg"
+        imageSrc="/images/home-hero.webp"
         imageAlt="Pristine white sand beach on the Gulf Coast with emerald green water"
         eyebrow="Gulf Coast Beach Vibes"
         headline="Your Guide to the Gulf Coast's Most Beautiful Beaches"
