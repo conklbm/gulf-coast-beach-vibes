@@ -139,7 +139,7 @@ export default function NewsletterBanner({ variant = 'hero' }: NewsletterBannerP
 
         {error && <p className="text-red-300 text-sm mt-3">{error}</p>}
         <p className="text-white/40 text-xs mt-4">
-          Join 2,000+ Gulf Coast insiders. Unsubscribe anytime.
+          Unsubscribe anytime.
         </p>
       </div>
     </section>

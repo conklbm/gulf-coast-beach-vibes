@@ -61,7 +61,7 @@ export default function NewsletterPage() {
             Gulf Coast tips from someone who actually lives here.
           </p>
           <p className="text-white/40 text-sm mb-8">
-            Join 2,000+ Gulf Coast insiders. No spam, ever. Unsubscribe anytime.
+            No spam, ever. Unsubscribe anytime.
           </p>
           <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 md:p-8 max-w-lg mx-auto">
             <NewsletterBanner variant="compact" />
