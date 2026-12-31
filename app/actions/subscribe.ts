@@ -4,7 +4,15 @@ export type SubscribeResult =
   | { success: true }
   | { success: false; error: string }
 
-export async function subscribeToNewsletter(email: string): Promise<SubscribeResult> {
+export async function subscribeToNewsletter(
+  email: string,
+  botField?: string
+): Promise<SubscribeResult> {
+  // Honeypot — bots fill hidden fields; silently accept and drop
+  if (botField) {
+    return { success: true }
+  }
+
   const apiKey  = process.env.BEEHIIV_API_KEY
   const pubId   = process.env.BEEHIIV_PUBLICATION_ID
 

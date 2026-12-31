@@ -7,18 +7,31 @@ interface NewsletterBannerProps {
   variant?: 'hero' | 'compact'
 }
 
+// Honeypot: hidden from people, but bots fill it in. Checked in the server action.
+function BotTrap() {
+  return (
+    <div className="hidden" aria-hidden="true">
+      <label>
+        Website
+        <input type="text" name="website" tabIndex={-1} autoComplete="off" />
+      </label>
+    </div>
+  )
+}
+
 export default function NewsletterBanner({ variant = 'hero' }: NewsletterBannerProps) {
   const [email,     setEmail]     = useState('')
   const [submitted, setSubmitted] = useState(false)
   const [loading,   setLoading]   = useState(false)
   const [error,     setError]     = useState('')
 
-  async function handleSubmit(e: React.FormEvent) {
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
     if (!email) return
+    const botField = String(new FormData(e.currentTarget).get('website') ?? '')
     setLoading(true)
     setError('')
-    const result = await subscribeToNewsletter(email)
+    const result = await subscribeToNewsletter(email, botField)
     if (result.success) {
       setSubmitted(true)
     } else {
@@ -41,6 +54,7 @@ export default function NewsletterBanner({ variant = 'hero' }: NewsletterBannerP
         ) : (
           <>
             <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3">
+              <BotTrap />
               <label htmlFor="newsletter-email-compact" className="sr-only">Email address</label>
               <input
                 id="newsletter-email-compact"
@@ -112,6 +126,7 @@ export default function NewsletterBanner({ variant = 'hero' }: NewsletterBannerP
             onSubmit={handleSubmit}
             className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto"
           >
+            <BotTrap />
             <label htmlFor="newsletter-email-hero" className="sr-only">Email address</label>
             <input
               id="newsletter-email-hero"
